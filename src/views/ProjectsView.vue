@@ -6,7 +6,7 @@
       src="/solarsystem.png" altText="solar system" url="https://github.com/Ryanjones0911/UTD-Graphics-Final-Project" />
     <ProjectCard title="Assessment Helper"
                  description="A faculty assessment and peer observation management application developed as a senior capstone project at UT Dallas. As technical lead and database co-lead, I worked on relational database architecture, PostgreSQL, automated university data ingestion, faculty data anonymization, and containerized deployment. The application facilitates observation scheduling, evaluation cycles, faculty management, and feedback collection."
-                 src="" altText="Assessment Helper Page Example" url="https://github.com/Ryanjones0911/rjonesdevsite.git"
+                 src="" altText="Assessment Helper Page Example" url="https://github.com/Ryanjones0911/rjonesdevsite.git"/>
   </main>
 </template>
 
