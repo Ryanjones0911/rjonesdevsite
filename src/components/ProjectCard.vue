@@ -33,6 +33,14 @@ defineProps<{
 
 }
 
+.project-card img {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
 @media (max-width: 430px) and (orientation: portrait) {
   main {
     max-width: 100%;
